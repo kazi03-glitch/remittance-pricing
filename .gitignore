@@ -1,0 +1,47 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Environment variables and credentials
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Local datasets
+data/raw/*
+data/processed/*
+
+# Preserve directory structure
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Development environment
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.log
+*.tmp
+~$*
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/

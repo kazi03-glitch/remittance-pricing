@@ -1,0 +1,29 @@
+# Data processing
+pandas
+numpy
+openpyxl
+
+# Data visualisation
+matplotlib
+seaborn
+plotly
+
+# Statistical analysis
+scipy
+statsmodels
+
+# Database management
+SQLAlchemy
+
+# Interactive application
+streamlit
+
+# Data acquisition
+requests
+
+# Interactive development
+jupyter
+ipykernel
+
+# Testing
+pytest
